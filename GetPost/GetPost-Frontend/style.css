@@ -1,0 +1,71 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #f3f4f6;
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    width: 80%;
+    margin: 40px auto;
+    text-align: center;
+}
+
+h1, h2 {
+    color: #333;
+}
+
+.btn-area {
+    margin-bottom: 20px;
+}
+
+button, .link-btn, .back-btn {
+    padding: 10px 20px;
+    background: #0078ff;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    margin: 5px;
+    cursor: pointer;
+    text-decoration: none;
+}
+
+button:hover, .link-btn:hover, .back-btn:hover {
+    background: #005fcc;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 25px;
+}
+
+table th, table td {
+    padding: 10px;
+    border-bottom: 1px solid #ccc;
+}
+
+.form-box {
+    width: 400px;
+    background: white;
+    padding: 20px 30px;
+    border-radius: 10px;
+    margin-top: 50px;
+}
+
+input[type="text"], input[type="number"] {
+    width: 95%;
+    padding: 10px;
+    margin: 8px 0;
+    border-radius: 5px;
+    border: 1px solid gray;
+}
+
+.radio-box label {
+    margin-right: 20px;
+}
+
+#msg {
+    margin-top: 15px;
+    font-weight: bold;
+}
